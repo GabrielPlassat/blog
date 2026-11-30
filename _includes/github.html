@@ -1,5 +1,6 @@
 {%- comment -%}
   Contenu de l'onglet « L'atelier » : projets exploratoires et activité récente.
+  Chaque carte : titre et résumé tirés du README (sinon nom et description GitHub).
   Données : _data/github.json, produit par scripts/github_activite.py
   pendant la publication (et chaque nuit). Absent ou vide → message d'attente.
 {%- endcomment -%}
@@ -24,8 +25,14 @@
   <div class="gh-grille">
     {%- for p in gh.projets %}
     <article class="gh-carte">
+      {%- if p.titre and p.titre != "" %}
+      <a class="gh-titre" href="{{ p.url }}">{{ p.titre | escape }}</a>
+      <span class="gh-nom">{{ p.nom }}</span>
+      {%- else %}
       <a class="gh-nom" href="{{ p.url }}">{{ p.nom }}</a>
-      {%- if p.description != "" %}<p>{{ p.description | escape }}</p>{% endif %}
+      {%- endif %}
+      {%- if p.resume and p.resume != "" %}<p>{{ p.resume | escape }}</p>
+      {%- elsif p.description != "" %}<p>{{ p.description | escape }}</p>{% endif %}
       <div class="gh-meta">
         {%- if p.langage != "" %}<span class="gh-lang">{{ p.langage }}</span>{% endif %}
         <span>maj {{ p.maj | date: "%d/%m/%Y" }}</span>

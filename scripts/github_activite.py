@@ -15,6 +15,7 @@ import datetime as dt
 import json
 import os
 import pathlib
+import re
 import sys
 import urllib.request
 
@@ -63,11 +64,75 @@ def appel(chemin):
         return json.load(reponse)
 
 
+def appel_texte(chemin):
+    """Comme appel(), mais renvoie le texte brut (README)."""
+    requete = urllib.request.Request(
+        "https://api.github.com/" + chemin,
+        headers={"Accept": "application/vnd.github.raw", "User-Agent": "blog-transports-du-futur"},
+    )
+    jeton = os.environ.get("GITHUB_TOKEN")
+    if jeton:
+        requete.add_header("Authorization", "Bearer " + jeton)
+    with urllib.request.urlopen(requete, timeout=20) as reponse:
+        return reponse.read().decode("utf-8", "replace")
+
+
+def nettoyer(ligne):
+    """Retire la syntaxe Markdown d'une ligne de texte."""
+    ligne = re.sub(r"!\[[^\]]*\]\([^)]*\)", "", ligne)            # images / badges
+    ligne = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", ligne)        # liens -> texte
+    ligne = re.sub(r"<[^>]+>", "", ligne)                          # balises HTML
+    ligne = re.sub(r"(\*\*|__|`)", "", ligne)                      # gras, code
+    ligne = re.sub(r"(?<!\w)[*_](\S[^*_]*?)[*_](?!\w)", r"\1", ligne)  # italique
+    return re.sub(r"\s+", " ", ligne).strip()
+
+
+def lire_readme(texte, longueur=260):
+    """Titre (premier « # ») et résumé (premiers paragraphes de texte) d'un README."""
+    titre, paragraphes, courant, dans_code = "", [], [], False
+    for brut in texte.splitlines() + [""]:
+        ligne = brut.strip()
+        if ligne.startswith("```"):
+            dans_code = not dans_code
+            continue
+        if dans_code:
+            continue
+        if ligne.startswith("#"):
+            if courant:
+                paragraphes.append(" ".join(courant)); courant = []
+            if not titre and ligne.startswith("# "):
+                titre = nettoyer(ligne[2:])
+            if sum(len(x) for x in paragraphes) >= 160:
+                break
+            continue
+        # tableaux, listes, citations, séparateurs : on s'arrête au paragraphe
+        if not ligne or ligne.startswith(("|", "- ", "* ", "+ ", ">", "---", "===")) or re.match(r"\d+[.)] ", ligne):
+            if courant:
+                paragraphes.append(" ".join(courant)); courant = []
+            continue
+        propre = nettoyer(ligne)
+        if propre:
+            courant.append(propre)
+    # un paragraphe qui annonce une liste (« … : ») n'apporte rien seul
+    paragraphes = [p for p in paragraphes if p and not p.endswith(":")]
+    resume = ""
+    for p in paragraphes:
+        resume = (resume + " " + p).strip()
+        if len(resume) >= 160:
+            break
+    if len(resume) > longueur:
+        coupe = resume[:longueur]
+        fin = max(coupe.rfind(". "), coupe.rfind(" ; "))
+        resume = coupe[: fin + 1] if fin > 120 else coupe.rsplit(" ", 1)[0] + "…"
+    return titre, resume
+
+
 def date(texte):
     return dt.datetime.fromisoformat(texte.replace("Z", "+00:00"))
 
 
-def construire(depots, evenements, reglages, maintenant):
+def construire(depots, evenements, reglages, maintenant, readmes=None):
+    readmes = readmes or {}
     exclure = {e.lower() for e in reglages.get("exclure", [])}
     gardes = [
         d for d in depots
@@ -98,7 +163,10 @@ def construire(depots, evenements, reglages, maintenant):
     projets = []
     nombre = int(reglages.get("nombre", 0)) or len(gardes)
     for d in gardes[:nombre]:
+        titre, resume = readmes.get(d["name"], ("", ""))
         projets.append({
+            "titre": titre,
+            "resume": resume,
             "nom": d["name"],
             "description": d.get("description") or "",
             "url": d["html_url"],
@@ -130,7 +198,15 @@ def main():
             evenements = appel(f"users/{utilisateur}/events/public?per_page=100")
         except Exception:
             evenements = []
-        donnees = construire(depots, evenements, reglages, dt.datetime.now(dt.timezone.utc))
+        readmes = {}
+        for d in depots:
+            if d.get("fork") or d.get("archived"):
+                continue
+            try:
+                readmes[d["name"]] = lire_readme(appel_texte(f"repos/{utilisateur}/{d['name']}/readme"))
+            except Exception:
+                pass  # pas de README : la description GitHub suffira
+        donnees = construire(depots, evenements, reglages, dt.datetime.now(dt.timezone.utc), readmes)
     except Exception as erreur:  # GitHub injoignable : on publie sans l'encart
         print(f"Activité GitHub indisponible ({erreur}) : encart masqué.", file=sys.stderr)
         donnees = {}
