@@ -47,7 +47,7 @@ Récemment, il cherche à structurer les modes d'intervention publics dans une o
 ## 📬 Contact
 
 - **Email** : gp@gabrielplassat.fr
-- **LinkedIn** : [Profil]([https://www.linkedin.com/in/plassat/])
+- **LinkedIn** : [Profil](https://www.linkedin.com/in/plassat/)
 
 ---
 
