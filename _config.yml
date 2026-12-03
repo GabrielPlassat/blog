@@ -1,14 +1,14 @@
 title: "Transports du Futur"
 description: "Vingt ans d'explorations des mobilités, des communs et des véhicules intermédiaires : cinq blogs réunis (2009-2026)"
-baseurl: "/blog"
-url: "https://gabrielplassat.github.io"
+baseurl: ""
+url: "https://blog.gabrielplassat.fr"
 
 logo: /assets/images/site/icone-192.png
 image: /assets/images/site/partage.png
 
 author:
   name: "Gabriel Plassat"
-  url: "https://gabrielplassat.github.io/blog/about/"
+  url: "https://blog.gabrielplassat.fr/about/"
 
 # Identité de l'auteur pour les moteurs et les IA (balise JSON-LD « sameAs »)
 social:
