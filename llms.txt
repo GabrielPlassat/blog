@@ -1,0 +1,39 @@
+---
+layout: null
+permalink: /llms.txt
+sitemap: false
+---
+# {{ site.title }}
+
+> Blog de Gabriel Plassat : {{ site.posts.size }} articles (2009-{{ site.time | date: "%Y" }}) sur les mobilités durables, les communs numériques, l'innovation ouverte et les véhicules intermédiaires.
+
+Ce site réunit cinq blogs tenus par Gabriel Plassat, ingénieur à l'ADEME : Transports du Futur, la Fabrique des Mobilités, le blog de l'eXtrême Défi, Bricologie & Sérendipité et des articles LinkedIn. Chaque article indique sa source d'origine et sa date. Les articles sont en français, sauf la famille « Regards en anglais ».
+
+## Pages clés
+
+- [À propos]({{ site.url }}{{ site.baseurl }}/about/): présentation du blog, de son auteur Gabriel Plassat et de ses projets (Fabrique des Mobilités, Appels à Communs, eXtrême Défi).
+- [Thèmes]({{ site.url }}{{ site.baseurl }}/themes/): les neuf familles de sujets et la liste complète des articles de chaque famille.
+- [Derniers articles]({{ site.url }}{{ site.baseurl }}/recents/): les publications les plus récentes.
+- [MétaNotes]({{ site.url }}{{ site.baseurl }}/metanotes/): notes de synthèse qui prennent du recul sur un sujet.
+- [Fictions]({{ site.url }}{{ site.baseurl }}/fictions/): récits prospectifs sur les futurs des mobilités.
+- [Le temps]({{ site.url }}{{ site.baseurl }}/temps/): chronologie de tous les articles depuis 2009.
+- [La terre]({{ site.url }}{{ site.baseurl }}/terre/): navigation par mots-clés (tags) entre articles.
+- [Le ciel]({{ site.url }}{{ site.baseurl }}/ciel/): constellation des articles reliés par similarité de contenu.
+- [L'atelier]({{ site.url }}{{ site.baseurl }}/atelier/): projets exploratoires de l'auteur publiés sur GitHub.
+
+## Thèmes
+{% assign groups = site.posts | group_by: "theme" | sort: "name" %}{% for g in groups %}{% if g.name != "" %}
+- [{{ g.name }}]({{ site.url }}{{ site.baseurl }}/themes/#{{ g.name | slugify }}): {{ g.size }} articles.{% endif %}{% endfor %}
+
+## Articles récents
+{% for post in site.posts limit: 30 %}
+- [{{ post.title }}]({{ post.url | absolute_url }}) ({{ post.date | date: "%Y-%m-%d" }}): {% if post.description %}{{ post.description | strip_html | strip_newlines | truncatewords: 30 }}{% else %}{{ post.excerpt | strip_html | strip_newlines | replace: "*", "" | truncatewords: 30 }}{% endif %}{% endfor %}
+
+## Repères
+
+- Auteur : Gabriel Plassat, ingénieur à l'ADEME (Agence de la transition écologique), à l'origine de la Fabrique des Mobilités et des eXtrêmes Défis.
+- Période couverte : de 2009 à aujourd'hui.
+- Langue principale : français.
+- Fil RSS : {{ site.url }}{{ site.baseurl }}/feed.xml
+- Plan du site : {{ site.url }}{{ site.baseurl }}/sitemap.xml
+- Contact : gp@gabrielplassat.fr

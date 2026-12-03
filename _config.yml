@@ -8,6 +8,15 @@ image: /assets/images/site/partage.png
 
 author:
   name: "Gabriel Plassat"
+  url: "https://gabrielplassat.github.io/blog/about/"
+
+# Identité de l'auteur pour les moteurs et les IA (balise JSON-LD « sameAs »)
+social:
+  name: "Gabriel Plassat"
+  links:
+    - "https://www.linkedin.com/in/plassat/"
+    - "https://github.com/GabrielPlassat"
+    - "https://x.com/gabrielplassat"
 
 theme: minima
 permalink: /:year/:month/:title/
