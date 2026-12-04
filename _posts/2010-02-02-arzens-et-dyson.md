@@ -32,7 +32,7 @@ Près de 60 ans les séparent et pourtant, l’œuf de **[Paul Arzens](http://fr
 
  
 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0120a8490063970b-120pi.png)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0120a8490063970b-pi.png)   ![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0128774ad756970c-120pi.png)
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0120a8490063970b-120pi.png)   ![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0128774ad756970c-120pi.png)
 
  
 
@@ -46,7 +46,7 @@ Près de 60 ans les séparent et pourtant, l’œuf de **[Paul Arzens](http://fr
 
  
 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0120a8492187970b-500pi.gif)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0120a8492187970b-pi.gif) 
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0120a8492187970b-500pi.gif) 
 
  
 

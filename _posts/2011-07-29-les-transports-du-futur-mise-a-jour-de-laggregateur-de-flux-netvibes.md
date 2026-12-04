@@ -15,7 +15,7 @@ L'aggrégateur **[Netvibes dédié aux Transports du Futur ](http://www.netvibe
 
  
 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0154341420e4970c-800wi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0154341420e4970c-pi.jpg) 
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0154341420e4970c-800wi.jpg) 
 
  
 

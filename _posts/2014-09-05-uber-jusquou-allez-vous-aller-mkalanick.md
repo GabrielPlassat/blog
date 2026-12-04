@@ -31,7 +31,7 @@ Déjà aujourd’hui, Uber et ses offres de mobilité exploitent les données pr
 
  
 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01b7c6d9ebb1970b-500wi.png)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01b7c6d9ebb1970b-pi.png)
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01b7c6d9ebb1970b-500wi.png)
 
  
 
@@ -39,7 +39,7 @@ En ouvrant sa plateforme, Uber fera naître de nouvelles données extrêmement r
 
  
 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01a73e0fd361970d-500wi.png)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01a73e0fd361970d-pi.png) 
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01a73e0fd361970d-500wi.png) 
 
  
 

@@ -45,7 +45,7 @@ Les **technologies émergentes qui sont les principaux moteurs** de la demande d
 
  
 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b013484853e77970c-800wi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b013484853e77970c-pi.jpg) 
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b013484853e77970c-800wi.jpg) 
 
  
 

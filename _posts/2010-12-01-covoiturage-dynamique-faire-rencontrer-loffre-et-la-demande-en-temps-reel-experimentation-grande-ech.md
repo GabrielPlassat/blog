@@ -19,13 +19,13 @@ For one thousand lucky commuters, traveling on one of the Seattle area’s busie
 
  
 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b013489a48edd970c-500wi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b013489a48edd970c-pi.jpg) 
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b013489a48edd970c-500wi.jpg) 
  
 In the near future, Avego’s [go520](http://avegonewsletter.cmail1.com/t/r/l/sfkdt/cijuixy/x) will add an additional easy, convenient and enhanced commute alternative into the mix of non-single occupancy vehicle available options for individuals to consider as they commute along the SR 520 corridor. SR 520 is one of two east-west roadways across Lake Washington and carries 115,000 vehicles (190,000 people) each day. Using Avego’s *Shared Transport* system, 250 drivers with GPS-enabled smartphones will offer the empty seats in their vehicles to 750 riders along the same route, in real time.
 
  
 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0147e04864a0970b-500wi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0147e04864a0970b-pi.jpg) 
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0147e04864a0970b-500wi.jpg) 
 Avego *Shared Transport* is the only ridesharing application that matches drivers and riders in real time as they travel, so you can rideshare whenever you want, from wherever you are.
 
  

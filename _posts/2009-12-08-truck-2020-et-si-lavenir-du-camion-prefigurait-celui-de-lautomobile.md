@@ -29,7 +29,7 @@ Ces propositions sont analysées, et des analogies avec le secteur de l’automo
 
  
 
-[]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0120a72d7ca0970b-pi.jpg)
+
 
  
 
@@ -37,7 +37,7 @@ Ces propositions sont analysées, et des analogies avec le secteur de l’automo
 
  
 
-[]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b012876305389970c-pi.jpg)
+
 
  
 
@@ -79,7 +79,7 @@ o    Collaborer avec les agences et ONG environnementales.
 
  
 
-·     **Redéfinir la marque** : Le véhicule devient de plus en plus une « commodité », la marque s’érode avec des différences entre les marchés matures et les marchés en croissance. []({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0120a72d752e970b-pi.jpg)Néanmoins, les constructeurs devront établir leur marque autour de solutions globales pour leur client, en passant du [**véhicule à des solutions plus large de mobilité**]({{ site.baseurl }}/2009/11/le-passage-de-lobjet-vehicule-aux-services-de-mobilite-une-chance/). « *Customers want transportation solutions-not simply a truck* ». Pour cela, 3 thèmes sont à intégrer au plus vite pour se différencier : TIC, développement de services complets, qualité des services orientés client. **En 2020, les 3 critères de choix majeurs seront : l’efficacité énergétique, le coût total de possession (TCO) et les performances environnementales**. Et si on regardait l’automobile de 2020 à travers ce prisme ? Aujourd’hui, en France, la moitié des achats des véhicules légers neufs est réalisés par des professionnels. Cette part est en croissance et on sait en complément que des services de mobilité impliquant des gestionnaires de véhicules vont se développer dans les années à venir. 
+·     **Redéfinir la marque** : Le véhicule devient de plus en plus une « commodité », la marque s’érode avec des différences entre les marchés matures et les marchés en croissance. Néanmoins, les constructeurs devront établir leur marque autour de solutions globales pour leur client, en passant du [**véhicule à des solutions plus large de mobilité**]({{ site.baseurl }}/2009/11/le-passage-de-lobjet-vehicule-aux-services-de-mobilite-une-chance/). « *Customers want transportation solutions-not simply a truck* ». Pour cela, 3 thèmes sont à intégrer au plus vite pour se différencier : TIC, développement de services complets, qualité des services orientés client. **En 2020, les 3 critères de choix majeurs seront : l’efficacité énergétique, le coût total de possession (TCO) et les performances environnementales**. Et si on regardait l’automobile de 2020 à travers ce prisme ? Aujourd’hui, en France, la moitié des achats des véhicules légers neufs est réalisés par des professionnels. Cette part est en croissance et on sait en complément que des services de mobilité impliquant des gestionnaires de véhicules vont se développer dans les années à venir. 
 
  
 

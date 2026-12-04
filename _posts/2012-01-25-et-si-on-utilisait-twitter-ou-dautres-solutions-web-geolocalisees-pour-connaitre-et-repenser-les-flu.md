@@ -22,4 +22,4 @@ La [**seconde carte**](http://www.fastcodesign.com/1665884/infographic-of-the-da
 D'après vous, laquelle faut-il utiliser pour construire des solutions de mobilité individuelles et collectives, publiques et privées ?
 
  [![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01630015cb60970d-500wi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01630015cb60970d-800wi.jpg)
- [![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01630015d255970d-800wi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01630015d255970d-pi.jpg)
+ ![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01630015d255970d-800wi.jpg)

@@ -70,7 +70,7 @@ Le véhicule électrique (VE) : pas de craintes sur l’autonomie ! Comme nous
 
  
 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01b8d0899ad4970c-320wi.png)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01b8d0899ad4970c-pi.png)Et surtout, la relative autonomie devient un élément pour définir les activités touristiques. Elle en devient le point de départ pour organiser ses plaisirs, ses découvertes. Les expérimentateurs s’interrogent : pourrait-on imaginer une app sur mobile ou dans le GPS du véhicule qui indiquerait les sites remarquables dans la zone d’autonomie du véhicule ? Dans nos activités quotidiennes, c’est plutôt l’inverse : je dois aller là, est-ce que l’autonomie du véhicule électrique me le permet, oui ou non.
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01b8d0899ad4970c-320wi.png)Et surtout, la relative autonomie devient un élément pour définir les activités touristiques. Elle en devient le point de départ pour organiser ses plaisirs, ses découvertes. Les expérimentateurs s’interrogent : pourrait-on imaginer une app sur mobile ou dans le GPS du véhicule qui indiquerait les sites remarquables dans la zone d’autonomie du véhicule ? Dans nos activités quotidiennes, c’est plutôt l’inverse : je dois aller là, est-ce que l’autonomie du véhicule électrique me le permet, oui ou non.
 
  
 

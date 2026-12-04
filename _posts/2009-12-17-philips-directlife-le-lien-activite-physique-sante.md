@@ -25,7 +25,7 @@ L’article «**[ Mobilité, Obésité, Santé, Innovons…vite ! ](https://w
 
  
 
-[]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0120a75d7059970b-pi.jpg)
+
 
  
 

@@ -59,7 +59,7 @@ En moyenne, chaque véhicule partagé est utilisé par 3 ménages et conduit par
 
  
 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0120a809a526970b-500pi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0120a809a526970b-pi.jpg) 
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0120a809a526970b-500pi.jpg) 
 Seulement 4 autopartages sur 20 fonctionnent sous statut associatif. Les 16 autres se font sans aucune structure juridique spécifique. **[Le fonctionnement de l’autopartage est basé sur la confiance]({{ site.baseurl }}/2010/01/la-puissance-des-reseaux-seratelle-suffisante/)**. Seulement 6 groupes ont rédigé un document écrit, formalisant de manière plus ou moins complète les règles de fonctionnement.
 
  

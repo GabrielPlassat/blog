@@ -35,7 +35,7 @@ Today, **[11 cities in Europe](http://urbact.eu/en/projects/low-carbon-urban-env
 
  
 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0133f25400d1970b-500pi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0133f25400d1970b-pi.jpg) 
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0133f25400d1970b-500pi.jpg) 
  
 
  [2010 05-21 final-evue_baseline_study](http://www.slideshare.net/transportsdufutur/2010-0521-finalevuebaselinestudy)View more [documents](http://www.slideshare.net/) from [transportsdufutur](http://www.slideshare.net/transportsdufutur).

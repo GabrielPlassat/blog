@@ -23,7 +23,7 @@ Le client ne connaît pas l'arrière boutique, une [**machine logistique**]({{ s
 
  
 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01761749613f970c-500wi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01761749613f970c-pi.jpg)
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01761749613f970c-500wi.jpg)
 **La mobilité des clients et les Lockers**
 
  
@@ -32,4 +32,4 @@ Avec Locker, Amazon complète son offre et avance ses pions. Des distributeurs d
 
  
 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b017617497907970c-500wi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b017617497907970c-pi.jpg)
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b017617497907970c-500wi.jpg)

@@ -61,4 +61,4 @@ Maintenance and hand-off: In the final months, the fellows document their work, 
 
  
 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b012877152754970c-500pi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b012877152754970c-pi.jpg)A San Francisco,  **[BART](http://www.bart.gov/schedules/developers/index.aspx)** a permit à M.Murcy de développer [**Transit Bay**](http://www.moiclog.com)**;** En France, M.Murcy a développé une [**application**](http://www.itineraire-paris.net) sur mobile concernant la disponibilité des vélos et des emplacements pour un itinéraire donné dans Paris.
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b012877152754970c-500pi.jpg)A San Francisco,  **[BART](http://www.bart.gov/schedules/developers/index.aspx)** a permit à M.Murcy de développer [**Transit Bay**](http://www.moiclog.com)**;** En France, M.Murcy a développé une [**application**](http://www.itineraire-paris.net) sur mobile concernant la disponibilité des vélos et des emplacements pour un itinéraire donné dans Paris.

@@ -18,7 +18,7 @@ Il y a à peine 10 ans, personne n'imaginait l'autopartage comme une solution cr
 
  
 
- [![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01a511b9b1d3970c-800wi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01a511b9b1d3970c-pi.jpg) 
+ ![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01a511b9b1d3970c-800wi.jpg) 
 
 [*projet Optimod'Lyon*](http://www.optimodlyon.com/)
 

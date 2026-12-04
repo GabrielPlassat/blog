@@ -27,7 +27,7 @@ Ce dispositif technique basé sur les principes de cryptage totalement décentra
 
  
 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01b8d09a5c8a970c-800wi.png)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01b8d09a5c8a970c-pi.png)   [![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01bb07b5b004970d-800wi.png)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01bb07b5b004970d-pi.png)
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01b8d09a5c8a970c-800wi.png)   ![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01bb07b5b004970d-800wi.png)
 
  
 

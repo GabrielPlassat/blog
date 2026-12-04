@@ -11,4 +11,4 @@ redirect_from:
   - /2012/02/16/bien-sur-le-partage-de-la-voirie-voiture-2-roues-3-roues-velos-pietons-est-un-probleme-recent/
 ---
 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0163017a034d970d-800wi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0163017a034d970d-pi.jpg)
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0163017a034d970d-800wi.jpg)

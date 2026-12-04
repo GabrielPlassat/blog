@@ -15,7 +15,7 @@ En fait, elles sont déjà prévisibles mais nous ne sommes pas capables de le m
 
  
 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b016768520532970b-500wi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b016768520532970b-pi.jpg)
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b016768520532970b-500wi.jpg)
 
  
 

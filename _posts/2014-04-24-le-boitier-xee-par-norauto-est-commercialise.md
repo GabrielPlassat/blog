@@ -21,7 +21,7 @@ Ce boitier télématique se connecte à la prise diagnostic du véhicule, accèd
 
  
 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01a511a796e4970c-320wi.png)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01a511a796e4970c-pi.png)
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01a511a796e4970c-320wi.png)
 
  
 

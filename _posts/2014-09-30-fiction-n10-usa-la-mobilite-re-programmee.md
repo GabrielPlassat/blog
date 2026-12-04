@@ -28,16 +28,16 @@ Fortement appuyés sur la technologie et le numérique, quatre scénario sont pr
 
  
 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01b8d0741bfe970c-800wi.png)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01b8d0741bfe970c-pi.png)
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01b8d0741bfe970c-800wi.png)
 
  
 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01b8d0741c48970c-800wi.png)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01b8d0741c48970c-pi.png) [![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01b7c6ea10de970b-800wi.png)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01b7c6ea10de970b-pi.png)
- [![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01b7c6ea10f9970b-800wi.png)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01b7c6ea10f9970b-pi.png)[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01bb078f7262970d-800wi.png)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01bb078f7262970d-pi.png)
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01b8d0741c48970c-800wi.png) ![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01b7c6ea10de970b-800wi.png)
+ ![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01b7c6ea10f9970b-800wi.png)![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01bb078f7262970d-800wi.png)
 
  
 
-  [![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01bb078f72af970d-800wi.png)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01bb078f72af970d-pi.png)
+  ![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01bb078f72af970d-800wi.png)
 
  
 

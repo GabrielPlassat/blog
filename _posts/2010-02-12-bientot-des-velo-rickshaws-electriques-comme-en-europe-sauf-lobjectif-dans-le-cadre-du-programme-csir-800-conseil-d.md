@@ -19,7 +19,7 @@ Born out of the recent CSIR vision, appropriately titled, CSIR-800 aimed at empo
 
  
 
- [![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01287794d4fb970c-320pi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01287794d4fb970c-pi.jpg) 
+ ![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01287794d4fb970c-320pi.jpg) 
 **Technical Features :**
 
  **Power source** **Solar and human** Drive Motor-assisted pedal-driven 
@@ -35,5 +35,5 @@ Fiche détaillée : **[ici]({{ site.baseurl }}/assets/images/2010/02/Soleckshaw-
 
  
 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01287794da47970c-320pi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01287794da47970c-pi.jpg) 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0120a8924b48970b-320pi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0120a8924b48970b-pi.jpg)
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01287794da47970c-320pi.jpg) 
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0120a8924b48970b-320pi.jpg)

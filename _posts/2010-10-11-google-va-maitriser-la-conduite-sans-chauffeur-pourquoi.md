@@ -44,7 +44,7 @@ Et si Google parvenait à maîtriser le déplacement d'objets roulants en milieu
 
  
 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0133f4fa90a1970b-800wi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0133f4fa90a1970b-pi.jpg) 
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0133f4fa90a1970b-800wi.jpg) 
 
  
 

@@ -19,7 +19,7 @@ Quelques tendances :
 
  
 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01310f2fa057970c-320pi.gif)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01310f2fa057970c-pi.gif)  
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01310f2fa057970c-320pi.gif)  
 
  
 L'évolution des émissions de CO2/km pondérées par les ventes montre une tendance nette à la baisse, plaçant la France à la tête des pays européens. On peut également noter que l'essence passe devant le Diesel. Ceci mérite de s'intéresser au sujet, plusieurs explications : 
@@ -33,11 +33,11 @@ En conséquence, le discours qui demandait de ne pas durcir les normes pollution
 
  
 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0120a8c8dd02970b-320pi.gif)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0120a8c8dd02970b-pi.gif) L'évolution des ventes par classe énergétique montre clairement la transition vers des véhicules plus petits, donc moins consommateurs. Le graphique suivant est lui sans appel, la masse chute : moins 80kg en deux ans ! Et pourtant depuis 2007, il n'y a pas eu de découverte majeure dans l'allégement des véhicules, dans les matériaux utilisés...
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0120a8c8dd02970b-320pi.gif) L'évolution des ventes par classe énergétique montre clairement la transition vers des véhicules plus petits, donc moins consommateurs. Le graphique suivant est lui sans appel, la masse chute : moins 80kg en deux ans ! Et pourtant depuis 2007, il n'y a pas eu de découverte majeure dans l'allégement des véhicules, dans les matériaux utilisés...
 
  
 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0120a94217a7970b-320pi.gif)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0120a94217a7970b-pi.gif) 
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0120a94217a7970b-320pi.gif) 
 Pour la seconde fois depuis 1993, la masse moyenne des véhicules vendus diminue. Les consommateurs n'achètent pas moins, ils achètent des véhicules adaptés à leurs besoins, donc mieux. La clé du succès pourrait donc être de proposer des véhicules petits et simples mais personnalisés, émotionnels et communautaires".
 
  

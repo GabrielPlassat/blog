@@ -35,4 +35,4 @@ Dans le monde, l’AIE dresse dans son groupe **[task 39](http://www.task39.org/
 
  
 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0133f2cc691b970b-500pi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0133f2cc691b970b-pi.jpg)
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0133f2cc691b970b-500pi.jpg)

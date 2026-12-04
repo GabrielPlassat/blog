@@ -34,7 +34,7 @@ Ces démarches collectives peuvent prendre la forme d’un **Plan de déplacemen
 
  
 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b012876a9cfef970c-500pi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b012876a9cfef970c-pi.jpg)
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b012876a9cfef970c-500pi.jpg)
 
  
 

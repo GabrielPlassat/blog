@@ -15,7 +15,7 @@ Simplicité, Efficacité énergétique, Réparabilité, économie ne sont pas no
 
  
 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b013485888b21970c-500pi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b013485888b21970c-pi.jpg) 
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b013485888b21970c-500pi.jpg) 
  **Extrait du [site](http://microcarmuseum.com/info.html) :**
 
  

@@ -27,7 +27,7 @@ L’IAURIF vient de publier une étude sur [**la mobilité des franciliens actif
 
  
 
-*[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01348000ce45970c-500pi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01348000ce45970c-pi.jpg)  *
+*![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01348000ce45970c-500pi.jpg)  *
 
  
 ***Une attention toute particulière mériterait d’être portée à deux de ces catégories**. La première regroupe les actifs de banlieue dont le foyer comporte des enfants d’âge scolaire et pour lesquels l’activité d’accompagnement contribue fortement à accroître l’intensité et la pénibilité de leurs programmes quotidiens. Des aides à l’accompagnement « collectif » bien adaptées pourraient contribuer à réduire le volume de ces déplacements devenus, dans bien des cas, passablement contraignants. La seconde est formée des actifs de banlieue travaillant en horaires décalés, dans des endroits souvent mal desservis par les transports collectifs, qui devraient se voir proposer une alternative à la voiture particulière, surtout si les effectifs de cette catégorie venaient à se renforcer.* 
@@ -128,7 +128,7 @@ Ainsi il nous faut considérer une explosion des configurations, qui seront éga
 
  
 
- [![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01348000d00b970c-500pi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01348000d00b970c-pi.jpg) 
+ ![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01348000d00b970c-500pi.jpg) 
   *Le **premier axe** explique, à lui seul, 10,3% de l’inertie. Au vu des variables explicatives les plus proches de l’axe, il peut être interprété comme reflétant l’opposition entre les programmes limités au seul travail et les programmes très « intenses » comportant un nombre élevé d’activités. Cette intensité du programme n’est d’ailleurs pas synonyme de diversité puisque le nombre d’activités répétées croît à mesure que le programme augmente en intensité : ainsi, plus le programme compte d’activités, plus l’individu est enclin à répéter certains types d’activités.*
 
  

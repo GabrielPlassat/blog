@@ -17,7 +17,7 @@ Produite et conçue en Pologne avec des caractéristiques basiques, mais largeme
 
 Polish firm Romet [presented](http://www.motors.romet.pl/pl/news/art71.html) at Intermot 2010 in Cologne a prototype of small neighborhood electric car (NEV) named 4E (Electric, Economic, Ecologic, Easy). The 4E may go into production in 2011, mainly for Western European markets. 
 
- [![]({{ site.baseurl }}/assets/images/old/6a00d8341c4fbe53ef013488482299970c-150wi.png)]({{ site.baseurl }}/assets/images/old/6a00d8341c4fbe53ef013488482299970c-800wi.png) *The Romet 4E. Click to enlarge.* 
+ ![]({{ site.baseurl }}/assets/images/old/6a00d8341c4fbe53ef013488482299970c-150wi.png) *The Romet 4E. Click to enlarge.* 
 
 Pricing isn’s set yet, but is projected to be in the range of €6,000-7,000.
 

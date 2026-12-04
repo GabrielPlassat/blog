@@ -43,7 +43,7 @@ For a short overview of ECTRI and its activities, you can download the following
 
  
 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b013485429190970c-500pi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b013485429190970c-pi.jpg) 
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b013485429190970c-500pi.jpg) 
  
 
  

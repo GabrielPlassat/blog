@@ -15,7 +15,7 @@ Il y a un an, la ville de San Francisco partageait ses données au grand public
 
  
 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0128770ca199970c-500pi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0128770ca199970c-pi.jpg) 
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0128770ca199970c-500pi.jpg) 
 Le site est **[là](http://govfresh.com/)**. La mise en oeuvre de **[Gov 2.0 Heroes](http://govfresh.com/category/gov-20-heroes/)** est également intéressante ...
 
  

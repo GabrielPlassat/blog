@@ -11,4 +11,4 @@ redirect_from:
   - /2011/10/06/why-the-world-need-to-start-carpooling/
 ---
 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b015435ede740970c-800wi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b015435ede740970c-pi.jpg)
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b015435ede740970c-800wi.jpg)

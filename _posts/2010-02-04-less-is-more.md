@@ -23,8 +23,8 @@ Les résultats sont décoiffants comme les éditions précédentes (qui défilen
 
  
 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01287761af3f970c-500pi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01287761af3f970c-pi.jpg)
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01287761af3f970c-500pi.jpg)
 
  
 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01287761afb5970c-500pi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01287761afb5970c-pi.jpg)   [![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0120a85f7a13970b-500pi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0120a85f7a13970b-pi.jpg)
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01287761afb5970c-500pi.jpg)   ![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0120a85f7a13970b-500pi.jpg)

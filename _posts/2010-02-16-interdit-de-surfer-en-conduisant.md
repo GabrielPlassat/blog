@@ -15,11 +15,11 @@ Le problème avec une voiture, c'est que le conducteur ne peut pas être connect
 
  
 
-Quand 93% des moins de 29 ans se connectent au moins une fois par jour (étude **[Portrait of Generation Next](http://pewresearch.org/millennials/)**), pas uniquement avec des ordinateurs, quand le partage d'information et de contenu augmente avec les jeunes générations, il y aura de plus en plus de différence entre les modes de transport qui offrent une connectivité et les autres ...[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b012877a92841970c-320pi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b012877a92841970c-pi.jpg)  
+Quand 93% des moins de 29 ans se connectent au moins une fois par jour (étude **[Portrait of Generation Next](http://pewresearch.org/millennials/)**), pas uniquement avec des ordinateurs, quand le partage d'information et de contenu augmente avec les jeunes générations, il y aura de plus en plus de différence entre les modes de transport qui offrent une connectivité et les autres ...![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b012877a92841970c-320pi.jpg)  
 
  
 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0120a8a69991970b-320pi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0120a8a69991970b-pi.jpg) 
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0120a8a69991970b-320pi.jpg) 
 Cisco (encore ! voir dernière note sur le Personal Travel Assistant **[ici]({{ site.baseurl }}/2010/02/personnal-travel-assistant-cisco/)**) et la ville de San Francisco mènent un **[projet pilote](http://www.cisco.com/web/about/ac79/ps/cud/tcb.html)**. 
 
  

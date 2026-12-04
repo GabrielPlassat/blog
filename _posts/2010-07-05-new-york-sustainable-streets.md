@@ -22,7 +22,7 @@ With the NY State Department of Transportation and the New York Police Departmen
 
  
 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0133f210d254970b-800wi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0133f210d254970b-pi.jpg)
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0133f210d254970b-800wi.jpg)
 
  
 

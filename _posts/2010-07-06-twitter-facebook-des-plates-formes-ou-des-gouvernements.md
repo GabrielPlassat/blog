@@ -35,8 +35,8 @@ Beaucoup de gens ont commencé à utiliser le terme écosystème pour décrire c
 
  Cette ambivalence s'illustre dans deux exemples ci dessus d'utilisations dans des applications liées aux transports : un compte **[twitter](https://twitter.com/nicesophia230/usagers)** pour une ligne de car entre Nice et Sophia et une page **[Facebook](http://www.facebook.com/?ref=home#!/transisere1920?ref=ts)** pour une ligne de car entre Lyon et Bougoin Jallieu. 
 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0134853d4329970c-500pi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0134853d4329970c-pi.jpg) 
- [![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0133f217ddf5970b-500pi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0133f217ddf5970b-pi.jpg) 
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0134853d4329970c-500pi.jpg) 
+ ![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0133f217ddf5970b-500pi.jpg) 
  
 
  

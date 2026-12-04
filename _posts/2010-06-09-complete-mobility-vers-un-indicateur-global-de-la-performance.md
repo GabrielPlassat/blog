@@ -43,7 +43,7 @@ L’étude propose 11 indicateurs, des notes par indicateurs, un score global, d
 
  
 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0133f077b7eb970b-500pi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0133f077b7eb970b-pi.jpg) 
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0133f077b7eb970b-500pi.jpg) 
  
 
  
@@ -52,7 +52,7 @@ L’étude propose 11 indicateurs, des notes par indicateurs, un score global, d
 
  
 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0133f077b915970b-500pi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0133f077b915970b-pi.jpg) 
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0133f077b915970b-500pi.jpg) 
 
  
 
@@ -64,7 +64,7 @@ L’étude propose 11 indicateurs, des notes par indicateurs, un score global, d
 
  
 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b013483a13267970c-500pi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b013483a13267970c-pi.jpg) 
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b013483a13267970c-500pi.jpg) 
 
  
 
@@ -76,7 +76,7 @@ L’étude propose 11 indicateurs, des notes par indicateurs, un score global, d
 
  
 
-***[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0133f077ba9f970b-500pi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0133f077ba9f970b-pi.jpg) 
+***![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0133f077ba9f970b-500pi.jpg) 
 
 60;*** 
 
@@ -86,7 +86,7 @@ La qualité et la performance du système global pourraient donc avoir les objec
 
  
 
- [![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0133f077bece970b-500pi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0133f077bece970b-pi.jpg) 
+ ![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0133f077bece970b-500pi.jpg) 
 
  
 

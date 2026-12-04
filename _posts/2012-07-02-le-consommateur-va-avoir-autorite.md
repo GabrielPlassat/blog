@@ -19,7 +19,7 @@ Tout ceci avait été abordé dans un article écrit il y a 2 ans ([**le voici**
 
  
 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0176160769d5970c-500wi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0176160769d5970c-pi.jpg)
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0176160769d5970c-500wi.jpg)
 
  
 

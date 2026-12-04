@@ -98,7 +98,7 @@ Le couplage émissions réelles des véhicules / qualité de l’air / modélisa
 
  
 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0120a7ece1c6970b-800wi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0120a7ece1c6970b-pi.jpg) 
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0120a7ece1c6970b-800wi.jpg) 
 
  
 

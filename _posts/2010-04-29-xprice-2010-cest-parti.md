@@ -29,7 +29,7 @@ Planning is presented below :
 
  
 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0133ed0d6c93970b-500pi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0133ed0d6c93970b-pi.jpg) 
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0133ed0d6c93970b-500pi.jpg) 
 The series of scored performance and evaluation events kicks off April 26, 2010 and continues through the end of August 2010. During this time, the Progressive Insurance Automotive X PRIZE will conduct several competition stages aimed at evaluating the efficiency, safety and performance of each competition vehicle under real world conditions. While in Michigan, the competition will allow the public and the automotive world an opportunity to witness the competition stages as they unfold. Additionally, ongoing and interactive updates will be available online at [www.progressiveautoxprize.org](http://www.progressiveautoxprize.org) throughout the competition stages.
 
  
@@ -54,6 +54,6 @@ All teams selected are presented **[here](http://www.progressiveautoxprize.org/t
 
  
 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0134803dc2ad970c-500pi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0134803dc2ad970c-pi.jpg) 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0134803dd15c970c-500pi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0134803dd15c970c-pi.jpg) 
- [![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0133ed0d819b970b-500pi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0133ed0d819b970b-pi.jpg)
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0134803dc2ad970c-500pi.jpg) 
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0134803dd15c970c-500pi.jpg) 
+ ![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0133ed0d819b970b-500pi.jpg)
