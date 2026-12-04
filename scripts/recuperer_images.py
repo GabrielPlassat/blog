@@ -105,7 +105,9 @@ def telecharger(url):
     except requests.RequestException:
         return None
     type_ = r.headers.get("Content-Type", "")
-    if r.status_code == 200 and len(r.content) > 200 and "html" not in type_:
+    debut = r.content[:512].lstrip().lower()
+    deguise = debut.startswith((b"<!doctype", b"<html", b"<head", b"<script")) or b"<html" in debut
+    if r.status_code == 200 and len(r.content) > 200 and "html" not in type_ and not deguise:
         return r.content
     return None
 
