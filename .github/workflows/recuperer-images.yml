@@ -2,6 +2,7 @@ name: Récupérer les images manquantes
 
 # À lancer à la main : onglet Actions > « Récupérer les images manquantes » > Run workflow.
 # Le résultat arrive sur la branche « images-recuperees », à fusionner par pull request.
+# Chaque exécution dure au plus une heure et reprend là où la précédente s'est arrêtée.
 on:
   workflow_dispatch:
 
@@ -14,6 +15,17 @@ jobs:
     timeout-minutes: 90
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Reprendre là où la dernière exécution s'est arrêtée
+        run: |
+          if git ls-remote --exit-code --heads origin images-recuperees; then
+            git fetch origin images-recuperees
+            git checkout images-recuperees
+          else
+            git checkout -b images-recuperees
+          fi
 
       - uses: actions/setup-python@v5
         with:
@@ -23,13 +35,14 @@ jobs:
         run: pip install requests
 
       - name: Chercher et télécharger les images
+        env:
+          DUREE_MAX_MINUTES: "60"
         run: python scripts/recuperer_images.py
 
       - name: Enregistrer sur la branche images-recuperees
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git checkout -b images-recuperees
           git add assets scripts/rapport-images.csv
           git commit -m "Images récupérées depuis les anciens blogs et web.archive.org" || exit 0
-          git push -f origin images-recuperees
+          git push origin images-recuperees
