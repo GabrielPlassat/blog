@@ -15,7 +15,7 @@ redirect_from:
 
  
 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0120a94039f2970b-320pi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0120a94039f2970b-pi.jpg) 
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0120a94039f2970b-320pi.jpg) 
  
 
  

@@ -30,7 +30,7 @@ Voici quelques détails listés en vrac, confirmant ou annonçant les fameuses n
 
  
  
-- [![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0120a7b12de2970b-500pi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0120a7b12de2970b-pi.jpg)Le cycle jour/nuit confirmé pour tous les circuits du jeu 
+- ![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0120a7b12de2970b-500pi.jpg)Le cycle jour/nuit confirmé pour tous les circuits du jeu 
 - Plus de 1000 voitures au programme 
 - Les dégâts de toutes les voitures seront aussi bien visuels que mécaniques 
 - 170 voitures auront aussi des dégâts à l'intérieur du cockpit ! 
@@ -54,7 +54,7 @@ Mais d'autres marques qui inspirent, ou veulent inspirer, le mouvement, la dynam
 
  
 
-[]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0120a7b14808970b-800wi.jpg)[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b012876b39283970c-500pi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b012876b39283970c-pi.jpg)
+[]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0120a7b14808970b-800wi.jpg)![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b012876b39283970c-500pi.jpg)
 
  
 

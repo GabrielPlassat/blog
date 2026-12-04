@@ -51,7 +51,7 @@ Passant aux spécifications logicielles, Jack constate que l’OS de cet ERR est
 Jack a un peu de retard dans ses tests, tout va tellement vite maintenant, le [**jeu**](http://www.mobility-trends.com/index.php/2013/03/come-out-and-play-towards-the-emergence-of-the-playable-city) est né d’une idée sortie d’on ne sait où il y a 10 jours ! un mélange de second lif
 e revu à la sauce bladerunner… chacun peut y configurer un “clone” pour se déplacer dans des modèles numériques précis des mégapoles, et vivre des aventures plus ou moins dangereuses.
 
-[![3_NewAsia_train]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01a73d9f2ee7970d-800wi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01a73d9f2ee7970d-pi.jpg)
+![3_NewAsia_train]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01a73d9f2ee7970d-800wi.jpg)
 
 [*Laurent Ben Mimoun*](http://www.blueman.ws/concept/total_recall.php)
 

@@ -19,7 +19,7 @@ Excellente mise à l'épreuve pour la technologie déployée par TomTom sur ses 
 
  
 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0148c6b62365970c-800wi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0148c6b62365970c-pi.jpg) 
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0148c6b62365970c-800wi.jpg) 
 
  
 

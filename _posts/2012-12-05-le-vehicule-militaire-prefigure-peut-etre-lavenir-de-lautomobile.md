@@ -31,7 +31,7 @@ Non pas forcément au niveau de l'objet (même si Transit City propose de nombre
 
  La **[plate forme](http://www.darpa.mil/Our_Work/TTO/Programs/Adaptive_Vehicle_Make__(AVM).aspx)** intègre tous les outils de co-conception multiacteurs jusqu'à la production dans une iFab grâce à la mise à disposition de briques. 
 
- [![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b017ee5ef2426970d-800wi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b017ee5ef2426970d-pi.jpg)
+ ![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b017ee5ef2426970d-800wi.jpg)
 
  
 

@@ -27,7 +27,7 @@ Ce nouveau service s'appuie sur le travail réalisé par [Géovélo](http://geov
 
  
 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0134878ab3a1970c-500wi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0134878ab3a1970c-pi.jpg)  
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0134878ab3a1970c-500wi.jpg)  
 
  
 Le moteur de calcul d'itinéraire de [Géovélo](http://geovelo.fr/) s'appuyant intégralement sur des données libres, gratuites et constitués par tout ceux qui souhaite les améliorer, vous pouvez participer à améliorer ce service. Vous n'avez pas besoin de grands choses, juste une connexion internet et une bonne connaissance de votre trajet. Il vous suffit alors d'améliorer la description des données présentes dans [OpenStreetMap](http://www.openstreetmap.org/) pour que [Géovélo](http://geovelo.fr/) et [le service de parcours en vélo de la ville de Paris](http://vgps.paris.fr/) en soit améliorer, une communauté dynamique, celle d'[OpenStreetMap en france](http://openstreetmap.fr/) sera vous aider. 

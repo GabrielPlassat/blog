@@ -28,5 +28,5 @@ Le conteneur peut également devenir immobile, comme par exemple pour des logem
 
  
 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0133ec7e2db9970b-500pi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0133ec7e2db9970b-pi.jpg) 
- [![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01347fae257e970c-800wi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01347fae257e970c-pi.jpg)
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0133ec7e2db9970b-500pi.jpg) 
+ ![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01347fae257e970c-800wi.jpg)

@@ -15,11 +15,11 @@ redirect_from:
 
  
 
-**Fiche n°1 :** [Présentation de l’Enquête Nationale Transports et Déplacements]({{ site.baseurl }}/assets/images/2010/12/Fiche_Mobilite_no1.pdf). 
+**Fiche n°1 :** Présentation de l’Enquête Nationale Transports et Déplacements. 
 
  
 
-**Fiche n°2 :** [Evolution des volumes et des caractéristiques des voyages à longue distance]({{ site.baseurl }}/assets/images/2010/12/Fiche_Mobilite_no2.pdf). 
+**Fiche n°2 :** Evolution des volumes et des caractéristiques des voyages à longue distance. 
 
  
 
@@ -27,7 +27,7 @@ redirect_from:
 
  
 
-**Fiche n°4 :** [Motorisation et mobilité : des comportements plus rationnels ?]({{ site.baseurl }}/assets/images/2010/12/1022w_Fiche_MOBILITE_no04.pdf)
+**Fiche n°4 :** Motorisation et mobilité : des comportements plus rationnels ?
 
  
 
@@ -35,7 +35,7 @@ redirect_from:
 
  
 
-**Fiche n°1 :** [Présentation de l’Enquête Nationale Transports et Déplacements]({{ site.baseurl }}/assets/images/2010/12/Fiche_Mobilite_no1.pdf). 
+**Fiche n°1 :** Présentation de l’Enquête Nationale Transports et Déplacements. 
 
  
 
@@ -59,7 +59,7 @@ L’ENTD a été conçue pour permettre d’étudier l’ensemble des pratiques 
 
  
 
-**Fiche n°2 :** [Evolution des volumes et des caractéristiques des voyages à longue distance]({{ site.baseurl }}/assets/images/2010/12/Fiche_Mobilite_no2.pdf). 
+**Fiche n°2 :** Evolution des volumes et des caractéristiques des voyages à longue distance. 
 
  
 
@@ -108,7 +108,7 @@ Au final, les parts modales évoluent de façon peu différenciée en fonction d
 
  
 
-**Fiche n°4 :** [Motorisation et mobilité : des comportements plus rationnels ?]({{ site.baseurl }}/assets/images/2010/12/1022w_Fiche_MOBILITE_no04.pdf)
+**Fiche n°4 :** Motorisation et mobilité : des comportements plus rationnels ?
 
  
 

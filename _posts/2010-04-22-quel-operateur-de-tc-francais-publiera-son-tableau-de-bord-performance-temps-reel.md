@@ -28,7 +28,7 @@ Below Global Dashboard :
  
  Focus on Citizen Survey : 
 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0133ecde9117970b-500pi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0133ecde9117970b-pi.jpg)
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0133ecde9117970b-500pi.jpg)
 
  
 

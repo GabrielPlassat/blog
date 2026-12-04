@@ -15,4 +15,4 @@ Le projet européen [**CityNetMobil** ](http://www.citynetmobil.org/)vise à exp
 
  
 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b015391eded91970b-800wi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b015391eded91970b-pi.jpg)
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b015391eded91970b-800wi.jpg)

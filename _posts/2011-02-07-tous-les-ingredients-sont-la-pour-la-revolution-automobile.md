@@ -23,7 +23,7 @@ Aujourd’hui, les principales solutions de mobilité peuvent être réprésent�
 
  
 
- [![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0147e260e0ee970b-800wi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0147e260e0ee970b-pi.jpg) 
+ ![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0147e260e0ee970b-800wi.jpg) 
 General Electric préfigure de son coté l’opérateur de mobilité, maîtrisant déjà aujourd’hui quasiment tous les éléments listés précédemment : production d’électricité, optimisation des réseaux électriques et donc du chargement des VE (smart grid), conception et réalisation de bornes, et demain expert des usages des VE (voir **[ICI]({{ site.baseurl }}/2010/11/general-electric-se-prepare-a-devenir-le-leader-mondial-en-matiere-de-mobilite-electrique/)**, **GE va acheter 25 000 VE**). D’ici deux ou trois ans, GE sera un des mieux placés pour définir le cahier des charges des prochains VE intégrés aux services, pour concevoir et réaliser toutes les interfaces, pour proposer des services parfaitement intégrés aux consommateurs.
 
  

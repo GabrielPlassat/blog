@@ -64,7 +64,7 @@ Compte tenu de nos moyens limités, cette mutation passe par des **[expérimenta
 
 [insérer ppt micro2macro]
 
-Le Nesta, l’agence de l’innovation britannique, ne dit pas autre chose dans son rapport sur **[le localisme de masse ]({{ site.baseurl }}/assets/images/2010/06/MassLocalism_Feb2010.pdf)**en évoquant le passage à l’échelle des projets locaux. Au lieu de supposer que la meilleure des solutions doive être déterminée, prescrite, conduite ou agrégée depuis le centre, les décideurs devraient créer plus de possibilités pour que les communautés développent et trouvent leurs propres solutions.
+Le Nesta, l’agence de l’innovation britannique, ne dit pas autre chose dans son rapport sur **le localisme de masse **en évoquant le passage à l’échelle des projets locaux. Au lieu de supposer que la meilleure des solutions doive être déterminée, prescrite, conduite ou agrégée depuis le centre, les décideurs devraient créer plus de possibilités pour que les communautés développent et trouvent leurs propres solutions.
 
 La PF2.0 sera donc capable d’identifier les synergies qu’il faut activer pour avoir un effet systémique, de penser des projets locaux autonomes mais inscrits dans un cadre, de proposer une stratégie globale pour achever une transformation via un réseau de micro-projets.
 

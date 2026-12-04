@@ -12,7 +12,7 @@ redirect_from:
 categorie: fiction
 ---
 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0168e770df75970c-800wi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0168e770df75970c-pi.jpg)
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0168e770df75970c-800wi.jpg)
 
  
 

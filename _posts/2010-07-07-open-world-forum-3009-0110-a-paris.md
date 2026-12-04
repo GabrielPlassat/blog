@@ -24,4 +24,4 @@ Having made a key contribution to the Internet revolution, the Free/Open Source 
 
  
 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0133f21e2156970b-800wi.gif)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0133f21e2156970b-pi.gif) [![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0133f21e2294970b-800wi.gif)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0133f21e2294970b-pi.gif)
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0133f21e2156970b-800wi.gif) ![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0133f21e2294970b-800wi.gif)

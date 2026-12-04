@@ -24,7 +24,7 @@ A bord, l'itinéraire permet de suivre les villes traversées en temps réel. A 
 
  
 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01347faa5dac970c-120pi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01347faa5dac970c-pi.jpg) [![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0133ec7a6a84970b-320pi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0133ec7a6a84970b-pi.jpg)[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0133ec7a6d18970b-320pi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0133ec7a6d18970b-pi.jpg) 
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01347faa5dac970c-120pi.jpg) ![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0133ec7a6a84970b-320pi.jpg)![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0133ec7a6d18970b-320pi.jpg) 
   
  Cette application a d'abord été développée pour la plateforme Android et sera disponible sur iPhone au mois d'avril 2010.
 

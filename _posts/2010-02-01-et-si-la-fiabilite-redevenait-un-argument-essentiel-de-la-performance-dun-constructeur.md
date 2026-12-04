@@ -37,7 +37,7 @@ Le malheur des uns, le bonheur de Hyundai-KIA …
 
  
 
- [![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0120a83a4828970b-500pi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0120a83a4828970b-pi.jpg) 
+ ![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0120a83a4828970b-500pi.jpg) 
 
  
 

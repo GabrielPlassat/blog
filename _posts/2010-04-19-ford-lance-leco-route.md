@@ -19,7 +19,7 @@ redirect_from:
 
  
 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01347ff9c6c9970c-500pi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01347ff9c6c9970c-pi.jpg) 
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01347ff9c6c9970c-500pi.jpg) 
  Photo: Ford
 
  

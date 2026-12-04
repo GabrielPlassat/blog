@@ -25,32 +25,32 @@ iTravel donc, permet d'organiser ses voyages. La fonction principale du logiciel
 
  
 
- ![]({{ site.baseurl }}/assets/images/2010/06/itraveldapple-1.gif) 
+  
 
- ![]({{ site.baseurl }}/assets/images/2010/06/itraveldapple-2.gif) 
+  
 
- ![]({{ site.baseurl }}/assets/images/2010/06/itraveldapple-3.gif) 
+  
 
- ![]({{ site.baseurl }}/assets/images/2010/06/itraveldapple-4.gif) 
+  
 
 iTravel permet également de gérer ses documents de voyage, de réserver certains services à l'aéroport de départ ou d'arrivée, d'acheter des billets d'avion, de train, de bus, etc.
 
- ![]({{ site.baseurl }}/assets/images/2010/06/itraveldapple-5.gif) 
+  
 
- ![]({{ site.baseurl }}/assets/images/2010/06/itraveldapple-6.gif) 
+  
 
- ![]({{ site.baseurl }}/assets/images/2010/06/itraveldapple-7.gif) 
+  
 
 L'application Transaction, elle, permet de transformer l'iPhone en terminal de paiement. L'appareil est alors capable de reconnaître une carte de crédit équipée de la technologie NFC pour recevoir un paiement, et de se transformer en carte de crédit.
 
- ![]({{ site.baseurl }}/assets/images/2010/06/itraveldapple-8.gif) 
+  
 
 Plutôt complet, le logiciel permet même de régler une facture à plusieurs. Par exemple, au restaurant, la liste des plats s'affiche à l'écran, et chaque convive n'a plus qu'à sélectionner ce qu'il souhaite payer, ajoutant s'il le souhaite un pourboire.
 
- ![]({{ site.baseurl }}/assets/images/2010/06/itraveldapple-9.gif) 
+  
 
- ![]({{ site.baseurl }}/assets/images/2010/06/itraveldapple-10.gif) 
+  
 
- ![]({{ site.baseurl }}/assets/images/2010/06/itraveldapple-11.gif) 
+  
 
 La présence de la technologie NFC est pour l'instant incertaine sur le prochain iPhone. En effet, les personnes ayant eu accès aux prototypes du prochain téléphone d'Apple n'ont pas trouvé trace d'une telle puce dans les entrailles de l'appareil. Mais ces derniers temps, le nombre de brevets relatifs à la NFC explose, et il est aujourd'hui presque certain que cette technologie fera son apparition sur l'iPhone un jour ou l'autre. Nous ne manquerons bien sûr pas de vous tenir au courant de toute nouvelle information dont nous disposerons sur le sujet.

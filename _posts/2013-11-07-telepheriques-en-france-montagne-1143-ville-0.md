@@ -44,7 +44,7 @@ Medellin est peut être l’exemple le plus connu, mais d’autres villes telles
 
  
 
-* [![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b019b00c4084d970d-800wi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b019b00c4084d970d-pi.jpg)
+* ![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b019b00c4084d970d-800wi.jpg)
 *
 
  

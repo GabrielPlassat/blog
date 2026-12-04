@@ -24,7 +24,7 @@ Le **[CERES](http://www.ceres.org/)**, qui rassemble une coalition nationale aux
 - ***63,000 new, full-time domestic auto industry jobs would be created in 2030 under the six percent scenario**; more than double the 31,000 jobs under the three percent scenario. * 
  
 
-* [![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b014e8a56fcbd970d-800wi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b014e8a56fcbd970d-pi.jpg) *
+* ![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b014e8a56fcbd970d-800wi.jpg) *
 
  
  

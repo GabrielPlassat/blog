@@ -11,7 +11,7 @@ redirect_from:
   - /2010/08/24/ouverture-des-donnees-publiques-en-france/
 ---
 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0134866dff0b970c-500wi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0134866dff0b970c-pi.jpg) 
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0134866dff0b970c-500wi.jpg) 
  
 La suite **[ICI ](http://libertic.wordpress.com/2010/08/22/villesdefranceopendata/)**.... et bien sûr **[la page de la FING ](http://www.reseaufing.org/pg/groups/1854/rutilisation-des-donnes-publiques/)**sur ce sujet
 

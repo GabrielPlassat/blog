@@ -56,4 +56,4 @@ Actualisation prévue en 2010 dans le cadre des travaux du Comité d'Expert ad-h
 [Consulter / Télécharger la feuille de route](http://www.ademe.fr/?name=4AC719E66CDA4B8A3F4566C8BA30E1711249463405594.pdf)
  
 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0120a693e2f6970b-800wi.gif)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0120a693e2f6970b-pi.gif)
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0120a693e2f6970b-800wi.gif)

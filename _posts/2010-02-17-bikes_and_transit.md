@@ -15,7 +15,7 @@ Une mine d'or sur le vélo, le vélo et le bus, le vélo et le train aux USA et 
 
  
 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0120a8acc314970b-120pi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0120a8acc314970b-pi.jpg) 
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0120a8acc314970b-120pi.jpg) 
 
  
 

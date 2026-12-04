@@ -15,8 +15,8 @@ redirect_from:
 
  
 
- []({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0133f26b1667970b-pi.jpg) 
- [![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b013485905dc8970c-500pi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b013485905dc8970c-pi.jpg) 
+  
+ ![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b013485905dc8970c-500pi.jpg) 
  *Présentation de l'éditeur :*
 
  

@@ -23,7 +23,7 @@ A suivre également sur Twitter, avec ci dessous une image des échanges obtenue
 
  
 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01a73d9bd38f970d-800wi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01a73d9bd38f970d-pi.jpg)
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01a73d9bd38f970d-800wi.jpg)
 
  
 

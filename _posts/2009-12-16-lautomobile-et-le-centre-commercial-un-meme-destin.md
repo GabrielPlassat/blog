@@ -34,7 +34,7 @@ Pour tenter de conserver ces commerces, de nombreuses pistes sont proposer : un
 
  
 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0120a7574834970b-120pi.png)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0120a7574834970b-pi.png) 
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0120a7574834970b-120pi.png) 
 ![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0120a75746cb970b-120pi.jpg) 
   
 

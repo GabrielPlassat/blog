@@ -15,11 +15,11 @@ redirect_from:
 
  
 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01a73de626b3970d-800wi.png)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01a73de626b3970d-pi.png)
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01a73de626b3970d-800wi.png)
 
  
 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01a511dac75c970c-800wi.png)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01a511dac75c970c-pi.png)
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01a511dac75c970c-800wi.png)
 
  
 

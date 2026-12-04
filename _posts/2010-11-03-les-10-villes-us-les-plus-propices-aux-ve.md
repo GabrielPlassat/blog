@@ -39,4 +39,4 @@ For the rest of the Top Ten, check out the infographic below:
 
  
 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0133f58bc11d970b-500wi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0133f58bc11d970b-800wi.jpg)
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0133f58bc11d970b-800wi.jpg)

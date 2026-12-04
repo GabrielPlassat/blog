@@ -35,7 +35,7 @@ Le 21 mai, l'entreprise a lancé l’[**Opération France Direct**](http://www.o
 
  
 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01a73def7580970d-800wi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01a73def7580970d-pi.jpg)
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01a73def7580970d-800wi.jpg)
 
  
 

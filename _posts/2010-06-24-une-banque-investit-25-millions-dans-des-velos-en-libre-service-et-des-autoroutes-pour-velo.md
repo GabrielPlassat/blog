@@ -29,7 +29,7 @@ Comme **[HSBC]({{ site.baseurl }}/2010/01/hsbc-investit-90-millions-deuro-dans-b
 
  
 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b013484df490c970c-500pi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b013484df490c970c-pi.jpg) 
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b013484df490c970c-500pi.jpg) 
  
 
  

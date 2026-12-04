@@ -51,4 +51,4 @@ La mise en oeuvre de ces outils de compréhension et d'action nécessite au pré
 
  
 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b017615dca9ae970c-500wi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b017615dca9ae970c-pi.jpg)
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b017615dca9ae970c-500wi.jpg)

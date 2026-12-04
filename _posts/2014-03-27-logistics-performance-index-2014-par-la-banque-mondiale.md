@@ -15,10 +15,10 @@ Dans le cadre du sommet [**Transport Driving Europe's Economy**](http://www.tran
 
  
 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01a5118fddfe970c-800wi.png)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01a5118fddfe970c-pi.png)
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01a5118fddfe970c-800wi.png)
 
  
 
  La World Bank montre l'influence de cet indice sur le commerce et les échanges entre pays. L'Europe se positionne particulièrement bien au niveau mondial avec 7 pays européens dans les 10 premiers. La France se classe 13ème. Le site dédié avec tous les résultats : **[LPI](http://lpi.worldbank.org/) et [le rapport 2014](https://web.archive.org/web/2018/http://transportsdufutur.ademe.fr/wp-content/uploads/sites/6/files/LPI_Report_2014.pdf).** 
 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01a3fce02e37970b-800wi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01a3fce02e37970b-pi.jpg)
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01a3fce02e37970b-800wi.jpg)

@@ -19,4 +19,4 @@ La participation des villes est plus que jamais nécessaire. Elles devront être
 
 [View Survey](http://surveys.polldaddy.com/s/EABEEE6C436F7E97/) 
 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01287713d672970c-320pi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01287713d672970c-pi.jpg)
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01287713d672970c-320pi.jpg)

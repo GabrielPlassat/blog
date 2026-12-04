@@ -45,7 +45,7 @@ Mais quand environ un tiers des accidents de la route mortels est dû à l'alcoo
 
  
 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0120a94fa569970b-500pi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0120a94fa569970b-pi.jpg)
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0120a94fa569970b-500pi.jpg)
 
  
 

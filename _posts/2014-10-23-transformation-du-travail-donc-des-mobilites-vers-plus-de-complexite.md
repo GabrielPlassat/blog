@@ -49,7 +49,7 @@ Décloisonner, faire circuler toutes les informations, donner le droit de faire
 
  
 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01bb079dfac8970d-800wi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01bb079dfac8970d-pi.jpg)
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b01bb079dfac8970d-800wi.jpg)
 
  
 

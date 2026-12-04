@@ -19,7 +19,7 @@ Et oui, en Inde (ou plus exactement à Delhi Gurgaon Noida Faridabad Ghaziabad e
 
  
 
-[![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0128779a6ea2970c-500pi.jpg)]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0128779a6ea2970c-pi.jpg)  
+![]({{ site.baseurl }}/assets/images/old/6a0120a66d2ad4970b0128779a6ea2970c-500pi.jpg)  
 
  
 
