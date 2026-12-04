@@ -1,0 +1,53 @@
+---
+layout: default
+title: Page introuvable
+permalink: /404.html
+sitemap: false
+---
+<div class="home2 page-404">
+  <h1>Cette page n'existe plus à cette adresse</h1>
+  <p class="lead">Le blog a déménagé et réunit maintenant {{ site.posts | size }} articles écrits depuis 2009. L'article que vous cherchez est sans doute toujours là, à une autre adresse. Les résultats ci-dessous partent des mots de l'adresse demandée ; vous pouvez aussi lancer votre propre recherche.</p>
+
+  <div class="search-section">
+    <input type="text" id="search-input" placeholder="Rechercher dans les {{ site.posts | size }} articles (titre, tags, texte)…" />
+    <div id="search-results"></div>
+  </div>
+
+  <nav class="entrees">
+    <a href="{{ site.baseurl }}/" class="entree"><b>Accueil</b><span>Toutes les entrées du blog.</span></a>
+    <a href="{{ site.baseurl }}/themes/" class="entree"><b>Thèmes</b><span>Neuf familles de sujets, chacune avec ses articles.</span></a>
+    <a href="{{ site.baseurl }}/temps/" class="entree"><b>Le temps</b><span>La chronologie complète, une ligne par année.</span></a>
+  </nav>
+
+  <section class="home-recents">
+    <h2>Derniers articles</h2>
+    <ul class="plist">
+      {% for post in site.posts limit:10 %}
+      <li><span class="pd">{{ post.date | date: "%m/%Y" }}</span><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></li>
+      {% endfor %}
+    </ul>
+  </section>
+</div>
+<script>window.BASE = "{{ site.baseurl }}";</script>
+<script src="{{ '/assets/js/search.js' | relative_url }}"></script>
+<script>
+// Pré-remplit la recherche avec les mots tirés de l'adresse demandée
+// (ex. /post/2012/03/le-velo-electrique.html → « le velo electrique »).
+(function () {
+  var input = document.getElementById('search-input');
+  if (!input) return;
+  var STOP = ['dans','pour','avec','sont','plus','vers','entre','comment','cette','leur','leurs','nous','vous','quoi','quand','sans','sous','chez','mais','aussi','tout','tous','toutes','http','https','www','html','index'];
+  var path = decodeURIComponent(location.pathname + ' ' + location.search);
+  var words = path
+    .replace(/\.(php|html?|aspx?)\b/gi, ' ')
+    .replace(/\b(index|post|posts|post-id|category|tag|page|blog|feed|wp-content|uploads|p)\b/gi, ' ')
+    .replace(/[^A-Za-zÀ-ÿ]+/g, ' ')
+    .split(' ')
+    .filter(function (w) { return w.length > 3 && STOP.indexOf(w.toLowerCase()) < 0; })
+    .slice(0, 4);
+  if (words.length) {
+    input.value = words.join(' ');
+    input.dispatchEvent(new Event('input'));
+  }
+})();
+</script>
