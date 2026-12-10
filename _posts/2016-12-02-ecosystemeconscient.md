@@ -5,8 +5,12 @@ date: 2016-12-02
 source: fabmob
 source_name: "Fabrique des Mobilités"
 original_url: "https://fabmob.io/blog/ecosystemeconscient"
-tags: []
+aussi_sur: "<a href=\"https://transportsdufutur.ademe.fr/2016/12/lage-ecosystemes-conscients.html\">Transports du Futur</a> (04/12/2016)"
+tags: ["Acteur historique des Mobilités et Logistiques", "Acteur numérique des Mobilités et des Logistiques", "anthropologie", "artiste", "communs", "confiance", "économie de l'attention", "économie de l'expérience", "économie fonctionnalité", "ecosystème", "Fabrique des mobilités", "Générateur de Mobilité", "holoptisme", "innovation", "intelligence collective", "monnaie complémentaire", "open innovation", "open source", "richesse", "Territoire Collectivité Etat Europe", "Usager Client Citoyen Multitude"]
 theme: "Communs, écosystèmes & open source"
+redirect_from:
+  - /2016/12/lage-ecosystemes-conscients/
+  - /2016/12/04/lage-ecosystemes-conscients/
 ---
 
 Constatons un certain nombre de chose. Allégeons-nous de réflexes et d’automatismes. Le temps presse. 2020 c’est demain et 2030 n’est pas loin. Dans un monde profondément [VICA]({{ site.baseurl }}/2013/07/light-foot-print-strategy/), l’allocation de la ressource principale, le temps, est à revoir.

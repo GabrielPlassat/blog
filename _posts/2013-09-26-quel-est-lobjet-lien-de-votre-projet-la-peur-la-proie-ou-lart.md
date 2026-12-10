@@ -5,10 +5,12 @@ date: 2013-09-26
 source: tdf
 source_name: "Transports du Futur"
 original_url: "https://transportsdufutur.ademe.fr/2013/09/quel-est-lobjet-lien-de-votre-projet-la-peur-la-proie-ou-lart-2.html"
+aussi_sur: "<a href=\"https://plassat.wordpress.com/2014/04/28/quel-est-lobjet-lien-de-votre-projet-la-peur-la-proie-ou-lart/\">Bricologie & Sérendipité</a> (28/04/2014)"
 tags: ["citoyen", "confiance", "économie de l'expérience", "gouvernance", "holoptisme", "innovation", "intelligence collective"]
 theme: "Intelligence collective & innovation"
 redirect_from:
   - /2013/09/26/quel-est-lobjet-lien-de-votre-projet-la-peur-la-proie-ou-lart/
+  - /2014/04/quel-est-l-objet-lien-de-votre-projet-la-peur-la-proie-ou-l-/
 ---
 
 La description d’un projet « innovant » est toujours révélatrice des dynamiques mises en œuvre par les partenaires, et en général des finalités réelles de cette innovation. Est-ce que le projet est engagé en réaction à des projets concurrents réels ou supposés ? ou encore pour éviter que d’autres ne le fassent avant vous ? ou bien pour améliorer une version précédente ? pour répondre à de nouvelles normes ? Dans ces cas-là, ce qui fédère ce collectif est la peur : de perdre un marché ou une rente. Dans le domaine de l’intelligence collective, cet « agent » fédérateur s’appelle « l’objet lien ». L'action de chacun des membres se construit autour et/ou avec un objet commun" (physique ou symbolique) qui va servir de catalyseur et de support pendant le projet. La peur est un objet lien bien connu, souvent utilisé, mais conduisant à de très faibles innovations de rupture.

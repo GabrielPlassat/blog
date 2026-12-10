@@ -5,10 +5,12 @@ date: 2014-10-23
 source: tdf
 source_name: "Transports du Futur"
 original_url: "https://transportsdufutur.ademe.fr/2014/10/transformation-du-travail-donc-des-mobilites-vers-plus-de-complexite.html"
-tags: ["cité", "citoyen", "commuter", "innovation", "intelligence collective", "plate-forme"]
+aussi_sur: "<a href=\"https://fabmob.io/blog/transformation-du-travail-donc-des-mobilites-vers-plus-de-complexite\">Fabrique des Mobilités</a> (07/04/2015)"
+tags: ["cité", "citoyen", "commuter", "innovation", "intelligence collective", "plate-forme", "fing", "lift", "poult", "sncf"]
 theme: "Intelligence collective & innovation"
 redirect_from:
   - /2014/10/23/transformation-du-travail-donc-des-mobilites-vers-plus-de-complexite/
+  - /2015/04/transformation-du-travail-donc-des-mobilites-vers-plus-de-complexite/
 ---
 
 **[inspiré par l'excellente conférence du [LIFT with FING](http://liftconference.com/lift-france-14/program_fr)]**

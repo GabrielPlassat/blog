@@ -5,8 +5,11 @@ date: 2015-06-04
 source: fabmob
 source_name: "Fabrique des Mobilités"
 original_url: "https://fabmob.io/blog/lecosysteme-et-les-partenaires"
+aussi_sur: "<a href=\"https://fabmob.io/blog/lecosysteme-et-les-partenaires-2\">Fabrique des Mobilités</a> (16/06/2015)"
 tags: []
 theme: "Communs, écosystèmes & open source"
+redirect_from:
+  - /2015/06/lecosysteme-et-les-partenaires-2/
 ---
 
 La Fabrique fait le choix de se centrer sur l’entrepreneur, de lui apporter des ressources organisées pour lui permettre de gagner du temps et de se centrer sur son projet. L’activité des entrepreneurs aidée par la Fabrique va générer des externalités qui seront intégralement reversées à cet écosystème : des réseaux d’acteurs et de projets, des communs, des connaissances. Mise en œuvre début 2015, la Fabrique, version prototype, se présente lors de [**Futur en Seine le 12 Juin**](http://www.futur-en-seine.paris/projet/innover-pour-linnovation/), au niveau des partenaires et leurs ressources, des Communs, des droits et contrats, de l’accompagnement des projets.

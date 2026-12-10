@@ -5,10 +5,12 @@ date: 2015-01-30
 source: tdf
 source_name: "Transports du Futur"
 original_url: "https://transportsdufutur.ademe.fr/2015/01/la-fabrique-des-mobilites-seveille.html"
-tags: ["Acteur historique des Mobilités et Logistiques", "Acteur numérique des Mobilités et des Logistiques", "art de la guerre", "Comment agir pour changer les pratiques ?", "Que sait-on de nos mobilités ?", "Territoire Collectivité Etat Europe"]
+aussi_sur: "<a href=\"https://fabmob.io/blog/la-fabmob-seveille\">Fabrique des Mobilités</a> (10/04/2015)"
+tags: ["Acteur historique des Mobilités et Logistiques", "Acteur numérique des Mobilités et des Logistiques", "art de la guerre", "Comment agir pour changer les pratiques ?", "Que sait-on de nos mobilités ?", "Territoire Collectivité Etat Europe", "fabmob", "numa"]
 theme: "Communs, écosystèmes & open source"
 redirect_from:
   - /2015/01/30/la-fabrique-des-mobilites-seveille/
+  - /2015/04/la-fabmob-seveille/
 ---
 
 Présentée au NUMA dans ces principes au NUMA le 22 Janvier, La Fabrique des Mobilités est un nouveau dispositif de soutien à l'innovation. Centré sur les entrepreneurs, notamment les start-ups, ce dispositif vise à compléter les solutions de financement, d'incubation et d'accélération existants. Il contient :

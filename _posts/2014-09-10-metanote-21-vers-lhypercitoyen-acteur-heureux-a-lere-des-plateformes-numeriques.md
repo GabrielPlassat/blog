@@ -5,10 +5,12 @@ date: 2014-09-10
 source: tdf
 source_name: "Transports du Futur"
 original_url: "https://transportsdufutur.ademe.fr/2014/09/metanote-21-vers-lhypercitoyen-acteur-heureux-a-lere-des-plateformes-numeriques.html"
+aussi_sur: "<a href=\"https://plassat.wordpress.com/2014/09/10/vers-lhypercitoyen-acteur-heureux-a-lere-des-plateformes-numeriques/\">Bricologie & Sérendipité</a> (10/09/2014)"
 tags: ["citoyen", "collectivité", "données réelles", "économie de l'expérience", "Fabrique des mobilités", "holoptisme", "intelligence collective", "internet", "open innovation", "open source", "plate-forme", "sousveillance", "surveillance"]
 theme: "Intelligence collective & innovation"
 redirect_from:
   - /2014/09/10/metanote-21-vers-lhypercitoyen-acteur-heureux-a-lere-des-plateformes-numeriques/
+  - /2014/09/vers-lhypercitoyen-acteur-heureux-a-lere-des-plateformes-num/
 categorie: metanote
 ---
 

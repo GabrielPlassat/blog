@@ -5,10 +5,12 @@ date: 2013-11-27
 source: tdf
 source_name: "Transports du Futur"
 original_url: "https://transportsdufutur.ademe.fr/2013/11/mathieu-philosophe-en-noosphere-et-amandine-hacker-artiste-leader-du-fablab.html"
+aussi_sur: "<a href=\"https://plassat.wordpress.com/2014/04/28/en-2050-nous-serons-heureux/\">Bricologie & Sérendipité</a> (28/04/2014)"
 tags: ["citoyen", "collectivité", "confiance", "cygne noir", "données réelles", "economie circulaire", "économie de l'expérience", "économie du quaternaire", "économie fonctionnalité", "Efficacité énergétique", "innovation", "intelligence collective", "open innovation", "open source", "partage de données", "Service de mobilité", "sousveillance", "transition générationnelle", "transparence"]
 theme: "Intelligence collective & innovation"
 redirect_from:
   - /2013/11/27/mathieu-philosophe-en-noosphere-et-amandine-hacker-artiste-leader-du-fablab/
+  - /2014/04/en-2050-nous-serons-heureux/
 categorie: fiction
 ---
 

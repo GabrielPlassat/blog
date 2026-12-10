@@ -5,10 +5,12 @@ date: 2016-05-02
 source: tdf
 source_name: "Transports du Futur"
 original_url: "https://transportsdufutur.ademe.fr/2016/05/communs-source-guerre.html"
+aussi_sur: "<a href=\"https://fabmob.io/blog/communs-lopen-source-objets-liens-lart-de-guerre-12\">Fabrique des Mobilités</a> (10/08/2016)"
 tags: ["art de la guerre", "Comment agir pour changer les pratiques ?", "communs", "E.Musk", "Fabrique des mobilités", "holoptisme", "innovation", "intelligence collective", "open innovation", "open source", "plate-forme", "Que sait-on de nos mobilités ?", "Territoire Collectivité Etat Europe"]
 theme: "Communs, écosystèmes & open source"
 redirect_from:
   - /2016/05/02/communs-source-guerre/
+  - /2016/08/communs-lopen-source-objets-liens-lart-de-guerre-12/
 ---
 
 Les communs (re)deviennent à la mode. Les livres et les théories fleurissent. Mais aujourd’hui ils ne parlent pas à la plupart des acteurs industriels. Elinor Ostrom décrit les biens communs comme une ***ressource rivale et non-exclusive,** *ce qui les distingue des biens publics, qui eux, sont non rivaux et non exclusifs. Elle souligne la dualité des communs, à la fois ***ressource exploitée en commun*** et ***régime de droits de propriété*** dérogeant au paradigme de la propriété privée.

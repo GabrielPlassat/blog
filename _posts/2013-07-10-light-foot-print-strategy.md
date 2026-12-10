@@ -5,10 +5,12 @@ date: 2013-07-10
 source: tdf
 source_name: "Transports du Futur"
 original_url: "https://transportsdufutur.ademe.fr/2013/07/light-foot-print-strategy.html"
+aussi_sur: "<a href=\"https://plassat.wordpress.com/2014/04/29/light-foot-print-strategy/\">Bricologie & Sérendipité</a> (29/04/2014)"
 tags: ["art de la guerre", "autarcie", "catastrophe", "cité", "citoyen", "connectivité", "cygne noir", "données réelles", "économie de l'expérience", "General Electric", "holoptisme", "innovation", "intelligence collective", "internet", "open innovation", "pensée complexe", "plate-forme"]
 theme: "Intelligence collective & innovation"
 redirect_from:
   - /2013/07/10/light-foot-print-strategy/
+  - /2014/04/light-foot-print-strategy/
 ---
 
 [**L’article** ](http://lecercle.lesechos.fr/entreprises-marches/management/organisation/221176457/quand-strategie-militaire-dessine-lentreprise-)de Charles Edouard Bouée, membre du comité executif du cabinet Roland Berger dans les Echos, est intéressant. Il développe une analogie entre la stratégie militaire américaine et l’entreprise de demain. Reprenant l’idée que les militaires préfigurent les organisations du futur (voir et revoir sur ce point les nombreux éléments de **[Transit City](http://www.transit-city.com/ateliers/precedentes/militaires/)**). Tentons d’appliquer ces tendances aux domaines des mobilités et entreprises de transports.

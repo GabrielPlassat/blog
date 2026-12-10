@@ -5,10 +5,12 @@ date: 2016-05-04
 source: tdf
 source_name: "Transports du Futur"
 original_url: "https://transportsdufutur.ademe.fr/2016/05/communs-source-objets-guerre.html"
+aussi_sur: "<a href=\"https://fabmob.io/blog/communs-lopen-source-objets-liens-lart-de-guerre-22\">Fabrique des Mobilités</a> (10/08/2016)"
 tags: ["art de la guerre", "citoyen", "Comment agir pour changer les pratiques ?", "communs", "E.Musk", "Fabrique des mobilités", "holoptisme", "innovation", "intelligence collective", "plate-forme", "Que sait-on de nos mobilités ?", "Territoire Collectivité Etat Europe"]
 theme: "Communs, écosystèmes & open source"
 redirect_from:
   - /2016/05/04/communs-source-objets-guerre/
+  - /2016/08/communs-lopen-source-objets-liens-lart-de-guerre-22/
 ---
 
 **Inspirer et faire alliance permet d’être plus fort, d’aller plus vite, avec moins de ressource. Dans un monde Vulnérable, Incertain, Complexe et surtout Ambigu, encore faut-il savoir le faire. Cet article est la suite du [N°1]({{ site.baseurl }}/2016/05/communs-source-guerre/).
