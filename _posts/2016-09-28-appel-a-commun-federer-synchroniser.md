@@ -9,7 +9,7 @@ tags: []
 theme: "Communs, écosystèmes & open source"
 ---
 
-Puisque l’innovation change, la Fabrique explore de nouveaux dispositifs de soutien à l’innovation. Les [**communs**](http://wiki.lafabriquedesmobilites.fr/wiki/Communs), l’open source et les « objets liens » se positionnent au centre la proposition de valeur de la Fabrique (lire les [**2 articles**]({{ site.baseurl }}/2016/08/communs-lopen-source-objets-liens-lart-de-guerre-12/)). Ces nouvelles ressources présentent de nombreux bénéfices à la fois individuellement pour les acteurs qui vont les utiliser, mais également collectivement pour l’écosystème dans son ensemble.
+Puisque l’innovation change, la Fabrique explore de nouveaux dispositifs de soutien à l’innovation. Les [**communs**](http://wiki.lafabriquedesmobilites.fr/wiki/Communs), l’open source et les « objets liens » se positionnent au centre la proposition de valeur de la Fabrique (lire les [**2 articles**]({{ site.baseurl }}/2016/05/communs-source-guerre/)). Ces nouvelles ressources présentent de nombreux bénéfices à la fois individuellement pour les acteurs qui vont les utiliser, mais également collectivement pour l’écosystème dans son ensemble.
 
 Avec la création de communautés d’intérêt et un **nouveau appel à commun**, la Fabrique organise ainsi l’identification et la production de ressources ouvertes et mutualisées entre plusieurs acteurs hétérogènes même en compétition : startups, mais aussi industries, laboratoires et territoires. Cet Appel à commun, ouvert à tous, permet ainsi à toutes les parties prenantes de se manifester, de rejoindre un projet déjà présenté ou d’initier un nouveau projet.
 

@@ -5,10 +5,12 @@ date: 2012-12-03
 source: tdf
 source_name: "Transports du Futur"
 original_url: " border-width: 1px 1px 0"
+aussi_sur: "<a href=\"https://plassat.wordpress.com/2014/04/29/les-donnees-et-la-vie-privee/\">Bricologie & Sérendipité</a> (29/04/2014)"
 tags: ["assistant de mobilité", "connectivité", "donnée data", "données réelles", "internet", "internet des objets", "surveillance"]
 theme: "Données & services numériques"
 redirect_from:
   - /2012/12/03/mobilite-servicielle-les-donnees-et-la-vie-privee/
+  - /2014/04/les-donnees-et-la-vie-privee/
 ---
 
 De nombreux articles (voir notamment **[les MétaNotes](/les-metanotes-tdf-transports-du-futur)**) ont souligné les liens nombreux entre nos mobilités multimodales et le numérique. Notre assistant personnel de mobilité, le smartphone, simplifie notre compréhension de l'environnement complexe en nous fournissant des informations ciblées et contextualisées. Ceci est particulièrement vrai dans le domaine des transports. Les données se révèlent être alors particulièrement importantes pour apporter le bon service au bon moment; elles prennent donc une valeur", que certains voudraient monétaire. 

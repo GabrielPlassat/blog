@@ -5,10 +5,12 @@ date: 2014-03-26
 source: tdf
 source_name: "Transports du Futur"
 original_url: "></p>  <!--more-->  <p style=\"\"text-align: justify"
+aussi_sur: "<a href=\"https://plassat.wordpress.com/2014/05/05/devenir-reflexif/\">Bricologie & Sérendipité</a> (05/05/2014)"
 tags: ["holoptisme", "intelligence collective", "internet"]
 theme: "Intelligence collective & innovation"
 redirect_from:
   - /2014/03/26/devenir-reflexif/
+  - /2014/05/devenir-reflexif/
 ---
 
 Les firmes se positionnaient vis à vis de leurs clients par des études marketing, des sondages, des panels consommateurs. Ces boucles rétroactives pauvres" permettaient de comprendre les besoins et de planifier le développement de produits de façon verticale. Cette approche est bien sûr dépassée dans un monde chaotique, complexe - [**au sens de complexus, ce qui est tissé ensemble**]({{ site.baseurl }}/2011/04/metanote-tdf-11-transports-mobilites-introduction-a-la-pensee-complexe/) -, interdépendant et hyperlié. Notre compréhension de la multitude doit évoluer, pour développer de meilleurs produits et services mais surtout pour nous permettre de mieux comprendre notre environnement et de mieux nous voir évoluer nous mêmes. 

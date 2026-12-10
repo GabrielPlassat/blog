@@ -5,10 +5,12 @@ date: 2013-12-10
 source: tdf
 source_name: "Transports du Futur"
 original_url: "https://transportsdufutur.ademe.fr/2013/12/quelles-sont-les-evolutions-a-venir-de-nos-structures-familiales-de-nos-communautes-et-donc-de-nous.html"
+aussi_sur: "<a href=\"https://plassat.wordpress.com/2014/04/28/apprenons-a-connaitre-les-citoyens-du-futur/\">Bricologie & Sérendipité</a> (28/04/2014)"
 tags: ["citoyen", "économie de l'expérience", "économie du quaternaire", "économie fonctionnalité", "holoptisme", "innovation", "intelligence collective", "philosophie", "plate-forme", "Plateforme d'idées", "Service de mobilité", "transition générationnelle"]
 theme: "Intelligence collective & innovation"
 redirect_from:
   - /2013/12/10/quelles-sont-les-evolutions-a-venir-de-nos-structures-familiales-de-nos-communautes-et-donc-de-nous/
+  - /2014/04/apprenons-a-connaitre-les-citoyens-du-futur/
 categorie: metanote
 ---
 
