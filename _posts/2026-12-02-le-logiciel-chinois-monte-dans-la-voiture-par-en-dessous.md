@@ -26,7 +26,7 @@ En 2020, Pékin invite Tesla à produire à Shanghai. C'est l'effet poisson-chat
 
 L'ordre des étapes compte autant que les mesures. D'abord protéger le marché. Ensuite gagner les volumes sur le matériel. Puis vendre le logiciel embarqué avec ce matériel. Et enfin monter dans la pile logicielle, en contournant soigneusement la couche visible par le consommateur, celle où les effets de réseau occidentaux sont encore trop forts.
 
-## Ce que dit le rapport de Rhodia, côté automobile
+## Ce que dit le rapport de Rhodium, côté automobile
 
 Les chiffres sont connus mais ils prennent ici une autre couleur. Les marques chinoises sont passées d'environ 19 % des ventes mondiales de voitures particulières en 2021 à environ 30 % en 2025. La Chine représente 37 % des ventes mondiales de voitures connectées. En 2025, 10 % des voitures neuves vendues en Chine étaient équipées d'une aide à la conduite avancée de niveau 2+, contre 6 % aux États-Unis et 1 % en Europe et au Japon. L'Europe était pourtant, il y a peu, le premier marché mondial de ces aides. Plusieurs constructeurs européens ont réduit ou abandonné leurs offres de niveau 3, pendant que la Chine multipliait les permis et les expérimentations.
 
