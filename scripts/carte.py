@@ -3,8 +3,14 @@
 Lit _posts/, écrit assets/data/carte.json et ajoute (ou met à jour) la ligne
 `theme:` dans le front matter de chaque article.
 À relancer après chaque ajout d'articles (Colab : pip install scikit-learn).
+
+Par défaut, les articles déjà sur la carte gardent leur thème et leur place ; seuls
+les nouveaux sont classés (thème du front matter s'il existe, sinon celui de leurs
+voisins) et posés près de leurs voisins. Voisins, liens et tags sont recalculés.
+`python scripts/carte.py --tout` refait tout le classement : ajouter ou retirer
+quelques articles suffit alors à en changer des centaines de thème.
 """
-import glob, html, json, os, re
+import glob, html, json, os, re, sys
 from collections import Counter
 import numpy as np
 from scipy.optimize import linear_sum_assignment
@@ -46,20 +52,45 @@ corpus = [p['t'] + ' ' + p['t'] + ' ' + ' '.join(p['tags']) * 2 + ' ' + p['txt']
 vec = TfidfVectorizer(stop_words=list(STOP), max_df=0.5, min_df=3, sublinear_tf=True,
                       token_pattern=r"(?u)\b[a-zA-Zàâäéèêëîïôöùûüçœ0-9]{3,}\b")
 X = vec.fit_transform(corpus); terms = vec.get_feature_names_out(); ti = {w: i for i, w in enumerate(terms)}
-nmf = NMF(n_components=len(THEMES), random_state=1, init='nndsvda', max_iter=800)
-W = nmf.fit_transform(X); C = nmf.components_
-score = np.array([[sum(C[k, ti[w]] for w in anc.split() if w in ti) for k in range(len(THEMES))] for _, anc in THEMES])
-r, c = linear_sum_assignment(-score)            # thème j <- composante c[j]
-W = W[:, c]; C = C[c]
-fam = W.argmax(1)
-for j, (n, _) in enumerate(THEMES):
-    print(n, '|', ', '.join(terms[np.argsort(-C[j])[:8]]), '|', int((fam == j).sum()))
-
 S = cosine_similarity(X); np.fill_diagonal(S, 0)
-emb = TSNE(n_components=2, metric='cosine', perplexity=30, random_state=3, init='random').fit_transform(X.toarray())
-lo, hi = np.percentile(emb, 1, 0), np.percentile(emb, 99, 0); emb = np.clip((emb - lo) / (hi - lo), 0, 1)
+CARTE = f'{ROOT}/assets/data/carte.json'
+noms = [n for n, _ in THEMES]
+old = json.load(open(CARTE, encoding='utf-8')) if os.path.exists(CARTE) and '--tout' not in sys.argv else None
+if old and [t['n'] for t in old['themes']] != noms:
+    sys.exit('Les thèmes ont changé : relancer avec --tout.')
+if old:      # on garde l'existant, on ne place que les nouveaux
+    place = {p['u']: p for p in old['posts']}
+    connus = np.array([p['u'] in place for p in posts])
+    mots = [t['mots'] for t in old['themes']]
+    fam = np.zeros(len(posts), int); emb = np.zeros((len(posts), 2))
+    choisi = [(re.search(r'^theme:\s*"?(.*?)"?\s*$', p['fm'], re.M) or [None, ''])[1] for p in posts]
+    for i, p in enumerate(posts):
+        if connus[i]:
+            q = place[p['u']]; fam[i] = q['f']; emb[i] = q['x'], q['y']
+    for i in np.flatnonzero(~connus):
+        v = np.argsort(-S[i] * connus)[:6]; poids = S[i, v] + 1e-9
+        fam[i] = np.bincount(fam[v], weights=poids).argmax()
+        emb[i] = np.average(emb[v[:3]], axis=0, weights=poids[:3])
+    for i, n in enumerate(choisi):          # un thème écrit à la main l'emporte
+        if n in noms:
+            fam[i] = noms.index(n)
+    W = np.eye(len(THEMES))[fam]
+    for i in np.flatnonzero(~connus):
+        print('nouveau :', posts[i]['u'], '|', noms[fam[i]])
+else:
+    nmf = NMF(n_components=len(THEMES), random_state=1, init='nndsvda', max_iter=800)
+    W = nmf.fit_transform(X); C = nmf.components_
+    score = np.array([[sum(C[k, ti[w]] for w in anc.split() if w in ti) for k in range(len(THEMES))] for _, anc in THEMES])
+    r, c = linear_sum_assignment(-score)            # thème j <- composante c[j]
+    W = W[:, c]; C = C[c]
+    fam = W.argmax(1)
+    emb = TSNE(n_components=2, metric='cosine', perplexity=30, random_state=3, init='random').fit_transform(X.toarray())
+    lo, hi = np.percentile(emb, 1, 0), np.percentile(emb, 99, 0); emb = np.clip((emb - lo) / (hi - lo), 0, 1)
+    mots = [list(terms[np.argsort(-C[j])[:8]]) for j in range(len(THEMES))]
+for j, n in enumerate(noms):
+    print(n, '|', ', '.join(mots[j]), '|', int((fam == j).sum()))
 byu = {p['u']: i for i, p in enumerate(posts)}
-out = [[byu[l] for l in p['links'] if l in byu and byu[l] != i] for i, p in enumerate(posts)]
+out = [[byu[l] for l in sorted(p['links']) if l in byu and byu[l] != i] for i, p in enumerate(posts)]
 inn = [[] for _ in posts]
 for i, o in enumerate(out):
     for j in o:
@@ -73,10 +104,11 @@ for p in posts:
         for b in range(a + 1, len(ts)):
             co[(ts[a], ts[b])] += 1
 Wn = W / (W.sum(1, keepdims=True) + 1e-9)
-tagfam = {t: int(Wn[[i for i, p in enumerate(posts) if t in p['tags']]].sum(0).argmax()) for t in top}
+tagfam = {n['id']: n['f'] for n in old['tags']['nodes']} if old else {}
+tagfam = {t: tagfam[t] if t in tagfam else int(Wn[[i for i, p in enumerate(posts) if t in p['tags']]].sum(0).argmax()) for t in top}
 
 data = dict(
-    themes=[dict(n=n, mots=list(terms[np.argsort(-C[j])[:8]])) for j, (n, _) in enumerate(THEMES)],
+    themes=[dict(n=n, mots=mots[j]) for j, n in enumerate(noms)],
     posts=[dict(i=i, t=p['t'], d=p['d'], u=p['u'], s=p['s'], f=int(fam[i]), w=p['w'],
                 x=round(float(emb[i, 0]), 4), y=round(float(emb[i, 1]), 4), tags=p['tags'][:6],
                 nb=[[int(j), round(float(S[i, j]), 2)] for j in np.argsort(-S[i])[:6]], out=out[i], inn=inn[i])

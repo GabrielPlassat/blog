@@ -17,6 +17,7 @@ Trois scripts Python, à lancer dans l'ordre (Colab ou poste local, `pip install
    écrit `assets/data/carte.json` et la ligne `theme:` de chaque article.
 
 Pour ajouter un article : créer `_posts/AAAA-MM-JJ-titre.md` avec le même front matter, puis relancer `carte.py`.
+Les articles déjà sur la carte gardent leur thème et leur place ; `carte.py --tout` refait tout le classement.
 
 ## github_activite.py
 
